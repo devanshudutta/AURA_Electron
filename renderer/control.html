@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Wallpaper Settings</title>
+  <link rel="stylesheet" href="control.css" />
+</head>
+<body>
+
+  <div id="loader">
+  <div class="loader-content">
+    <div class="spinner"></div>
+    <div class="loader-text">Loading wallpapers…</div>
+  </div>
+</div>
+
+
+  <h2>Wallpapers</h2>
+
+<div id="grid"></div>
+
+<button id="add">＋ Add Wallpaper</button>
+
+<!-- MODAL -->
+<!-- MODAL -->
+<div id="modal" class="hidden">
+  <div class="modal-backdrop"></div>
+
+  <div class="modal-content">
+    <video id="modalPreview" muted loop></video>
+
+    <label>
+      <input type="checkbox" id="mute"> Mute
+    </label>
+
+    <label>
+      <input type="checkbox" id="pause"> Pause on fullscreen
+    </label>
+
+    <div class="actions">
+      <button id="confirm">Confirm</button>
+      <button id="cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+
+  <script src="control.js"></script>
+</body>
+</html>

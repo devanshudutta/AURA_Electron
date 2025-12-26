@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+.preview {
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.preview video {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: black;
+}
+
+#filename {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.7;
+  word-break: break-all;
+}
+
+button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  background: #4f46e5;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6366f1;
+}
+
+.toggles {
+  margin-top: 16px;
+}
+
+.toggles label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.wallpaper-card {
+  background: #1a1a1a;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.wallpaper-card video {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+}
+
+#modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  position: relative;
+  background: #111;
+  padding: 16px;
+  border-radius: 8px;
+  width: 300px;
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#modalPreview {
+  width: 100%;
+  height: 160px;          /* 🔥 THIS IS THE KEY */
+  object-fit: cover;
+  background: black;
+  border-radius: 6px;
+  flex-shrink: 0;         /* prevents stretching */
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #0f0f0f;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader-content {
+  text-align: center;
+  color: white;
+  opacity: 0.8;
+}
+
+.loader-text {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #333;
+  border-top-color: #4f46e5;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
